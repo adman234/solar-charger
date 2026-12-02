@@ -1,0 +1,101 @@
+Ref,Value,Symbol,Footprint,Sheet,Note
+B1,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+B2,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+B3,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+B4,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+B5,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+B6,18650 3.7V,BT,Battery:BatteryHolder_MPD_BH-18650-PC2,03_battery_bms.kicad_sch,confirm footprint matches your holder
+C1,10uF 35V,C,Capacitor_SMD:C_1206_3216Metric,01_solar_input.kicad_sch,
+C2,10uF 35V,C,Capacitor_SMD:C_1206_3216Metric,01_solar_input.kicad_sch,
+C3,100nF 50V,C,Capacitor_SMD:C_0603_1608Metric,01_solar_input.kicad_sch,
+C4,10uF 35V,C,Capacitor_SMD:C_1206_3216Metric,02_mppt_charger.kicad_sch,
+C5,10uF 35V,C,Capacitor_SMD:C_1206_3216Metric,02_mppt_charger.kicad_sch,
+C6,22uF 16V,C,Capacitor_SMD:C_1206_3216Metric,02_mppt_charger.kicad_sch,
+C7,22uF 16V,C,Capacitor_SMD:C_1206_3216Metric,02_mppt_charger.kicad_sch,
+C8,1uF,C,Capacitor_SMD:C_0603_1608Metric,02_mppt_charger.kicad_sch,
+C9,1uF 16V,C,Capacitor_SMD:C_0603_1608Metric,02_mppt_charger.kicad_sch,
+C10,47nF,C,Capacitor_SMD:C_0603_1608Metric,02_mppt_charger.kicad_sch,
+C11,100nF,C,Capacitor_SMD:C_0603_1608Metric,02_mppt_charger.kicad_sch,
+C20,100nF,C,Capacitor_SMD:C_0603_1608Metric,03_battery_bms.kicad_sch,
+C21,100nF,C,Capacitor_SMD:C_0603_1608Metric,03_battery_bms.kicad_sch,
+C22,100nF,C,Capacitor_SMD:C_0603_1608Metric,03_battery_bms.kicad_sch,
+C23,1uF,C,Capacitor_SMD:C_0603_1608Metric,03_battery_bms.kicad_sch,
+C30,100uF 25V,C,Capacitor_SMD:CP_Elec_6.3x7.7,04_usbc_pd.kicad_sch,
+C31,22uF 25V,C,Capacitor_SMD:C_1206_3216Metric,04_usbc_pd.kicad_sch,
+C32,22uF 25V,C,Capacitor_SMD:C_1206_3216Metric,04_usbc_pd.kicad_sch,
+C40,10nF,C,Capacitor_SMD:C_0603_1608Metric,05_usba_5v.kicad_sch,
+C41,100nF,C,Capacitor_SMD:C_0603_1608Metric,05_usba_5v.kicad_sch,
+C42,10uF 25V,C,Capacitor_SMD:C_1206_3216Metric,05_usba_5v.kicad_sch,
+C43,10uF 25V,C,Capacitor_SMD:C_1206_3216Metric,05_usba_5v.kicad_sch,
+C44,22uF 10V,C,Capacitor_SMD:C_1206_3216Metric,05_usba_5v.kicad_sch,
+C45,22uF 10V,C,Capacitor_SMD:C_1206_3216Metric,05_usba_5v.kicad_sch,
+C46,10uF 16V,C,Capacitor_SMD:C_1206_3216Metric,05_usba_5v.kicad_sch,
+C47,100uF 10V,C,Capacitor_SMD:CP_Elec_6.3x7.7,05_usba_5v.kicad_sch,
+D1,SMBJ24A (TVS),D,Diode_SMD:D_SMB,01_solar_input.kicad_sch,
+D2,BZT52C10 (10V zener),D,Diode_SMD:D_SOD-123,01_solar_input.kicad_sch,
+D3,LED green (STAT1),D,LED_SMD:LED_0603_1608Metric,02_mppt_charger.kicad_sch,
+D4,LED red (STAT2),D,LED_SMD:LED_0603_1608Metric,02_mppt_charger.kicad_sch,
+D5,Schottky (B0520),D,Diode_SMD:D_SOD-123,02_mppt_charger.kicad_sch,
+D6,SMBJ24A (TVS),D,Diode_SMD:D_SMB,04_usbc_pd.kicad_sch,
+D11,LED 5V present,D,LED_SMD:LED_0603_1608Metric,05_usba_5v.kicad_sch,
+D21,LED,D,LED_SMD:LED_0603_1608Metric,04_usbc_pd.kicad_sch,
+D22,LED,D,LED_SMD:LED_0603_1608Metric,04_usbc_pd.kicad_sch,
+D23,LED,D,LED_SMD:LED_0603_1608Metric,04_usbc_pd.kicad_sch,
+D24,LED,D,LED_SMD:LED_0603_1608Metric,04_usbc_pd.kicad_sch,
+F1,PTC 1.1A hold / 2.2A trip,F,Fuse:Fuse_1812_4532Metric,01_solar_input.kicad_sch,
+F2,10A fuse (blade/SMD),F,Fuse:Fuse_2920_7451Metric,03_battery_bms.kicad_sch,swap footprint for a blade-fuse holder if preferred
+J1,SOLAR IN (5.08mm screw terminal),TB2,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,01_solar_input.kicad_sch,Use 7.62mm pitch if you want bigger terminals
+J2,"NTC 10k (wire, near cells)",JST2,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,02_mppt_charger.kicad_sch,
+J3,MASTER SWITCH (SPST >=10A DC),TB2,TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal,03_battery_bms.kicad_sch,
+J4,"pack NTC (optional, to PD IC)",JST2,Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical,03_battery_bms.kicad_sch,
+J5,USB-C receptacle (16-pin),USB_C,,04_usbc_pd.kicad_sch,choose footprint to match part
+J6,USB-A receptacle,USB_A,,05_usba_5v.kicad_sch,choose footprint to match part
+L1,10uH >=3A sat,L,,02_mppt_charger.kicad_sch,pick footprint with the inductor you buy
+L2,4.7uH >=4.5A sat,L,,05_usba_5v.kicad_sch,pick footprint with the inductor you buy
+Q1,AO3401A (-30V P-FET),Q_PMOS,Package_TO_SOT_SMD:SOT-23,01_solar_input.kicad_sch,
+Q2,AO3400A (high side),Q_NMOS,Package_TO_SOT_SMD:SOT-23,02_mppt_charger.kicad_sch,
+Q3,AO3400A (low side),Q_NMOS,Package_TO_SOT_SMD:SOT-23,02_mppt_charger.kicad_sch,
+Q4,N-FET 30V 30A (DSG),Q_NMOS_DPAK,Package_TO_SOT_SMD:TO-252-2,03_battery_bms.kicad_sch,
+Q5,N-FET 30V 30A (CHG),Q_NMOS_DPAK,Package_TO_SOT_SMD:TO-252-2,03_battery_bms.kicad_sch,
+R1,100k,R,Resistor_SMD:R_0603_1608Metric,01_solar_input.kicad_sch,
+R2,1.40M 1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R3,100k 1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R4,499k 0.1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R5,100k 0.1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R6,5.23k 1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R7,30.1k 1%,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R8,1k,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R9,1k,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R10,100k,R,Resistor_SMD:R_0603_1608Metric,02_mppt_charger.kicad_sch,
+R12,TBD: 3S value per datasheet,R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R13,10k (only if no NTC),R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R14,43.2k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R15,49.9k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R16,43.2k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R17,49.9k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R18,0R DNP (BC1.2 short),R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R19,1k,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R20,100R,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R21,100R,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R22,100R,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R23,100R,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R24,100R,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R25,10k,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R26,10k,R,Resistor_SMD:R_0603_1608Metric,03_battery_bms.kicad_sch,
+R31,1k,R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R32,1k,R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R33,1k,R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R34,1k,R,Resistor_SMD:R_0603_1608Metric,04_usbc_pd.kicad_sch,
+R40,100k,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R41,52.3k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R42,10k 1%,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R43,TBD per datasheet (~2.4A),R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+R44,100k,R,Resistor_SMD:R_0603_1608Metric,05_usba_5v.kicad_sch,
+RS2,5mohm 1% 2W (sense),R,Resistor_SMD:R_2512_6332Metric,03_battery_bms.kicad_sch,
+RSNS,20mohm 1% 1W,R,Resistor_SMD:R_2512_6332Metric,02_mppt_charger.kicad_sch,
+SW1,KEY button,SW,,04_usbc_pd.kicad_sch,tactile SMD switch
+U1,BQ24650,BQ24650,Package_DFN_QFN:QFN-16-1EP_3x3mm_P0.5mm_EP1.7x1.7mm,02_mppt_charger.kicad_sch,VERIFY pinout/footprint against datasheet (pin numbers are placeholders)
+U2,BQ77915,BQ77915,,03_battery_bms.kicad_sch,VERIFY pinout/footprint against datasheet (pin numbers are placeholders)
+U3,IP2368,IP2368,,04_usbc_pd.kicad_sch,VERIFY pinout/footprint against datasheet (pin numbers are placeholders; power-stage pins missing)
+U4,TPS62933,TPS62933,,05_usba_5v.kicad_sch,VERIFY pinout/footprint against datasheet (pin numbers are placeholders)
+U5,TPS2553,TPS2553,Package_TO_SOT_SMD:SOT-23-6,05_usba_5v.kicad_sch,VERIFY pinout/footprint against datasheet (pin numbers are placeholders)

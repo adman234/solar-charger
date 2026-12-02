@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "solar-charger")(type "KiCad")(uri "${KIPRJMOD}/lib/solar-charger.kicad_sym")(options "")(descr "Project placeholder symbols"))
+)
